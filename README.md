@@ -117,10 +117,10 @@ guruprasad = {
 
 ## 🛰️ Next epoch
 
-- [ ] Stronger Machine Learning and Deep Learning foundations
-- [ ] Better LLM applications with RAG
-- [ ] Agentic workflows with LangGraph
-- [ ] Sharper Python, SQL and problem-solving
+- [ ] Exploring innovative approaches to intelligent application development
+- [ ] Building advanced LLM applications with RAG
+- [ ] Developing multi-agent systems and workflows using LangGraph
+- [ ] Refining Python, SQL and problem-solving skills
 
 ---
 
