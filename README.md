@@ -235,7 +235,7 @@ An exploratory data analysis project focused on understanding customer shopping 
 <img src="https://img.shields.io/badge/GitHub-GuruprasadMopagar-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-<a href="YOUR_LINKEDIN_PROFILE_URL">
+<a href="https://www.linkedin.com/in/guruprasadmopagar?utm_content=profile&utm_medium=member_android&utm_source=chatgpt.com">
 <img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
