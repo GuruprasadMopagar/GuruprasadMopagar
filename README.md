@@ -84,16 +84,31 @@ flowchart LR
 |---|---|---|---|---|
 | **Category** | 🟢 Excellent | 🔵 Good | 🟡 Moderate | 🔴 Low |
 
-<details>
-<summary><b>📄 Result #3 · Emotion Detection Using NLP</b>: identifies emotions in text</summary>
+<details open>
+<summary><b>📄 Result #3 · MNIST Handwritten Digit Classification</b>: reads digits 0 to 9 with three neural networks compared</summary>
 <br>
 
-- Text analysis with NLP techniques
-- Machine learning based classification and prediction
+- Dataset: 70,000 grayscale 28×28 images (60,000 training, 10,000 testing)
+- Checked missing values, normalized pixels to 0 to 1, reshaped images and encoded labels
+- Visualized digit samples with Matplotlib and Seaborn
+- Built and compared a Perceptron, an ANN and a CNN
+- Used Dropout (0.5) in the CNN to reduce overfitting
 
-![Python](https://img.shields.io/badge/Python-1e1b4b?style=flat-square) ![NLP](https://img.shields.io/badge/NLP-1e1b4b?style=flat-square) ![Machine Learning](https://img.shields.io/badge/Machine_Learning-1e1b4b?style=flat-square)
+![Python](https://img.shields.io/badge/Python-1e1b4b?style=flat-square) ![TensorFlow](https://img.shields.io/badge/TensorFlow-1e1b4b?style=flat-square) ![Keras](https://img.shields.io/badge/Keras-1e1b4b?style=flat-square) ![NumPy](https://img.shields.io/badge/NumPy-1e1b4b?style=flat-square) ![Pandas](https://img.shields.io/badge/Pandas-1e1b4b?style=flat-square) ![Matplotlib](https://img.shields.io/badge/Matplotlib-1e1b4b?style=flat-square) ![Seaborn](https://img.shields.io/badge/Seaborn-1e1b4b?style=flat-square) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-1e1b4b?style=flat-square)
 
 </details>
+
+```mermaid
+flowchart LR
+    A[✍️ 28×28 image] --> B[Conv 32 + ReLU] --> C[Max pool] --> D[Conv 64 + ReLU] --> E[Max pool]
+    E --> F[Flatten] --> G[Dense 128] --> H[Dropout 0.5] --> I[Softmax 10] --> J[🔢 Digit]
+```
+
+| Model | Architecture | Accuracy |
+|---|---|---|
+| Perceptron | Flatten → Dense 10 | 90.79% |
+| ANN | Flatten → 128 → 64 → 10 | 97.34% |
+| **CNN** 🏆 | 2 × (Conv + Pool) → 128 → 10 | **99.11%** (validation) |
 
 <details>
 <summary><b>📄 Result #4 · Customer Shopping Behaviour Analysis</b>: turns shopping data into business insights</summary>
@@ -116,7 +131,7 @@ flowchart LR
 | 🖥️ **Interface** | Streamlit · Power BI |
 | 🤖 **LLM & agents** | LangChain · LangGraph · OpenRouter · RAG |
 | 🧲 **Retrieval** | FAISS · Hugging Face Embeddings · PyMuPDF · python-docx · Tesseract OCR |
-| 📐 **ML & NLP** | Scikit-learn · Machine Learning · Deep Learning · NLP |
+| 📐 **ML & NLP** | TensorFlow · Keras · Scikit-learn · Machine Learning · Deep Learning · NLP |
 | 📊 **Data** | SQL · Pandas · NumPy · Matplotlib · Seaborn |
 | 🔧 **Foundation** | Python · Git · GitHub · uv · VS Code |
 
