@@ -3,6 +3,7 @@
 <img src="./hero.svg" width="100%" alt="Guruprasad Sateesh Mopagar: Python, Machine Learning, Generative AI">
 
 [![GitHub](https://img.shields.io/badge/GitHub-GuruprasadMopagar-0b1020?style=for-the-badge&logo=github)](https://github.com/GuruprasadMopagar)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/guruprasadmopagar)
 ![Location](https://img.shields.io/badge/Bengaluru-India-0f766e?style=for-the-badge)
 ![Open](https://img.shields.io/badge/Open_to-AI%2FML_%26_GenAI_roles-6d28d9?style=for-the-badge)
 
@@ -16,7 +17,8 @@ guruprasad = {
     "college":   "Karavali Institute of Technology, Mangalore (2026)",
     "based_in":  "Bengaluru, India",
     "codes_in":  ["Python", "SQL"],
-    "exploring": ["Machine Learning", "Deep Learning", "NLP"],
+    "learned":   ["Machine Learning", "Deep Learning"],
+    "exploring": ["NLP"],
     "curious":   ["LLMs", "RAG", "LangChain", "Embeddings", "Vector DBs"],
     "goal":      "Generative AI Engineer",
 }
@@ -112,8 +114,6 @@ guruprasad = {
 | 📐 **ML & NLP** | TensorFlow · Keras · Scikit-learn · Machine Learning · Deep Learning · NLP |
 | 📊 **Data** | SQL · Pandas · NumPy · Matplotlib · Seaborn |
 | 🔧 **Foundation** | Python · Git · GitHub · uv · VS Code |
-
-</div>
 
 ## 🛰️ Next epoch
 
