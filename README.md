@@ -1,108 +1,132 @@
 <div align="center">
 
-# Hi, I'm Guruprasad Sateesh Mopagar 👋
+# Hey, I'm Guruprasad 👋
 
-### Computer Science & Engineering Graduate | Python Developer | AI/ML & GenAI Enthusiast
+### Python Developer · AI/ML Enthusiast · Generative AI Explorer
 
-Building practical applications with Python, Machine Learning, LLMs and Retrieval-Augmented Generation.
+I build practical applications with Python, machine learning, and LLM-powered technologies.
 
-[![GitHub](https://img.shields.io/badge/GitHub-GuruprasadMopagar-181717?style=for-the-badge&logo=github)](https://github.com/GuruprasadMopagar)
-[![Location](https://img.shields.io/badge/Location-Bengaluru%2C%20India-0A66C2?style=for-the-badge&logo=googlemaps&logoColor=white)](#about-me)
+<p>
+  <a href="https://github.com/GuruprasadMopagar">
+    <img src="https://img.shields.io/badge/GitHub-GuruprasadMopagar-181717?style=for-the-badge&logo=github" alt="GitHub">
+  </a>
+  <img src="https://img.shields.io/badge/Based%20in-Bengaluru%2C%20India-0A66C2?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location">
+  <img src="https://img.shields.io/badge/Open%20to-Learning%20%26%20Opportunities-16A34A?style=for-the-badge" alt="Open to opportunities">
+</p>
 
 </div>
 
 ---
 
-## `$ whoami`
+## 👨‍💻 About Me
 
-```yaml
-name: Guruprasad Sateesh Mopagar
-education: B.E. in Computer Science and Engineering
-location: Bengaluru, India
-interests:
-  - Artificial Intelligence and Machine Learning
-  - Generative AI and Large Language Models
-  - Retrieval-Augmented Generation (RAG)
-  - Python development and problem solving
-currently_building:
-  - AI-powered applications
-  - LLM and RAG-based projects
-```
+I'm a **Computer Science and Engineering graduate** who enjoys turning ideas into working applications. My interests are in Artificial Intelligence, Machine Learning, Generative AI, and building useful solutions with Python.
 
-## `$ cat ./about-me.md`
+- 🎓 B.E. in Computer Science and Engineering
+- 🐍 Working with Python, SQL, and object-oriented programming
+- 🤖 Exploring Machine Learning, Deep Learning, NLP, and Generative AI
+- 🧠 Building with LLMs, RAG, LangChain, embeddings, and vector databases
+- 🛠️ Learning by developing projects and solving practical problems
+- 📍 Bengaluru, India
 
-- 🎓 I have completed my **B.E. in Computer Science and Engineering**.
-- 🐍 I work with **Python and SQL**, and enjoy building practical software projects.
-- 🤖 I am interested in **Machine Learning, Deep Learning, NLP, Generative AI and LLM applications**.
-- 🔎 I explore **RAG, LangChain, embeddings, vector databases and LLM integration**.
-- 🚀 I enjoy learning new technologies by implementing end-to-end projects.
-- 📍 Based in Bengaluru, India.
+## 🚀 Featured Projects
 
-## `$ ls ./featured-projects`
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📊 AI-Powered Pitch Deck Analyzer</h3>
+      <p>Analyzes startup pitch decks using RAG. Extracts key business information, evaluates decks, identifies potentially unsupported claims, and presents results in a Streamlit interface.</p>
+      <p><strong>Built with:</strong><br>Python · Streamlit · LangChain · FAISS · OpenRouter · PyMuPDF · Tesseract OCR</p>
+      <p><a href="https://github.com/GuruprasadMopagar">Explore my GitHub repositories →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧠 LLM Resume Analyzer</h3>
+      <p>Uses a large language model to analyze resumes, compare them with job descriptions, and generate feedback and improvement suggestions.</p>
+      <p><strong>Built with:</strong><br>Python · Streamlit · LangChain · OpenRouter</p>
+      <p><a href="https://github.com/GuruprasadMopagar">Explore my GitHub repositories →</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏢 Employee Management System</h3>
+      <p>A web application with admin and employee portals for employee management, attendance, leave workflows, announcements, and communication.</p>
+      <p><strong>Built with:</strong><br>Python · Django · HTML · CSS · JavaScript · Bootstrap · SQLite</p>
+      <p><a href="https://github.com/GuruprasadMopagar">Explore my GitHub repositories →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛍️ Customer Shopping Behaviour Analysis</h3>
+      <p>Explores customer shopping data to identify patterns and derive useful business insights using Python and SQL.</p>
+      <p><strong>Built with:</strong><br>Python · Pandas · SQL · MySQL · Power BI</p>
+      <p><a href="https://github.com/GuruprasadMopagar">Explore my GitHub repositories →</a></p>
+    </td>
+  </tr>
+</table>
 
-| Project | What it does | Technologies |
-|---|---|---|
-| **AI-Powered Pitch Deck Analyzer** | Analyzes startup pitch decks, extracts key business information, scores decks and flags potentially unsupported claims using a RAG pipeline. Includes a Streamlit interface. | Python, Streamlit, LangChain, OpenRouter, FAISS, PyMuPDF, Tesseract |
-| **LLM Resume Analyzer** | Uses an LLM to analyze resumes, compare them with job descriptions and provide improvement suggestions. | Python, Streamlit, LangChain, OpenRouter |
-| **Employee Management System** | Web application with admin and employee portals for employee management, attendance, leave, payroll-related workflows and communication. | Python, Django, HTML, CSS, JavaScript, Bootstrap, SQLite |
-| **Customer Shopping Behaviour Analysis** | Analyzes customer shopping behaviour and explores insights from retail data. | Python, Pandas, SQL, MySQL, Power BI |
-
-> Project descriptions summarize the work. Visit my repositories for source code and implementation details.
-
-## `$ cat ./tech-stack`
-
-### Programming and Databases
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-### AI, Machine Learning and GenAI
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-102230?style=flat-square)
-![Deep Learning](https://img.shields.io/badge/Deep%20Learning-6A5ACD?style=flat-square)
-![NLP](https://img.shields.io/badge/NLP-008080?style=flat-square)
-![GenAI](https://img.shields.io/badge/Generative%20AI-412991?style=flat-square)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square)
-
-### Data and Visualization
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-
-### Web and Developer Tools
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-
-## `$ git stats`
+## 🧰 Technologies & Tools
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=GuruprasadMopagar&show_icons=true&theme=tokyonight&hide_border=true)
+**Languages**
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=GuruprasadMopagar&layout=compact&theme=tokyonight&hide_border=true)
+<img src="https://skillicons.dev/icons?i=python,java,html,css,js" alt="Python, Java, HTML, CSS and JavaScript">
 
-![GitHub Streak](https://streak-stats.demolab.com?user=GuruprasadMopagar&theme=tokyonight&hide_border=true)
+**AI, Data & Frameworks**
+
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,django,mysql" alt="TensorFlow, PyTorch, Django and MySQL">
+
+**Developer Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,anaconda" alt="Git, GitHub, VS Code and Anaconda">
 
 </div>
 
-## `$ connect`
+<p align="center">
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white">
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square">
+  <img src="https://img.shields.io/badge/RAG-6C47FF?style=flat-square">
+  <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square">
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black">
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white">
+</p>
 
-- **GitHub:** [@GuruprasadMopagar](https://github.com/GuruprasadMopagar)
-- **LinkedIn:** Add your LinkedIn profile URL here.
-
----
+## 📈 GitHub at a Glance
 
 <div align="center">
 
-### Thanks for visiting my profile! ⭐
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=GuruprasadMopagar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics">
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GuruprasadMopagar&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages">
 
-*Always learning, building and improving.*
+<img src="https://streak-stats.demolab.com?user=GuruprasadMopagar&theme=tokyonight&hide_border=true" alt="GitHub contribution streak">
+
+</div>
+
+## 🌱 What I'm Focusing On
+
+- Building stronger foundations in Machine Learning and Deep Learning
+- Developing LLM applications with RAG and retrieval techniques
+- Exploring agentic AI workflows and tool integration
+- Improving Python, SQL, problem-solving, and software development skills
+
+## 🤝 Let's Connect
+
+I'm always happy to connect with developers, learn from others, and explore interesting opportunities.
+
+<p align="center">
+  <a href="https://github.com/GuruprasadMopagar">
+    <img src="https://img.shields.io/badge/GitHub-Follow%20me-181717?style=for-the-badge&logo=github" alt="Follow on GitHub">
+  </a>
+  <!-- Replace the placeholder below with your actual LinkedIn profile URL. -->
+  <a href="YOUR_LINKEDIN_PROFILE_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn">
+  </a>
+</p>
+
+<div align="center">
+
+### Thanks for stopping by! ✨
+
+*Keep learning. Keep building. Keep growing.*
 
 </div>
