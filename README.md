@@ -1,248 +1,126 @@
 <div align="center">
 
-# 👋 Hey, I'm Guruprasad Sateesh Mopagar
+<img src="./hero.svg" width="100%" alt="Guruprasad Sateesh Mopagar: Python, Machine Learning, Generative AI">
 
-### Python Developer | AI/ML Enthusiast | Generative AI Explorer
+[![GitHub](https://img.shields.io/badge/GitHub-GuruprasadMopagar-0b1020?style=for-the-badge&logo=github)](https://github.com/GuruprasadMopagar)
+![Location](https://img.shields.io/badge/Bengaluru-India-0f766e?style=for-the-badge)
+![Open](https://img.shields.io/badge/Open_to-AI%2FML_%26_GenAI_roles-6d28d9?style=for-the-badge)
 
-Building practical AI-powered applications with **Python, Machine Learning, Large Language Models, and Retrieval-Augmented Generation.**
+</div>
 
-📍 Bengaluru, India
+## 🧬 `profile.load()`
 
+```python
+guruprasad = {
+    "degree":    "B.E. Computer Science and Engineering",
+    "college":   "Karavali Institute of Technology, Mangalore (2026)",
+    "based_in":  "Bengaluru, India",
+    "codes_in":  ["Python", "SQL"],
+    "exploring": ["Machine Learning", "Deep Learning", "NLP"],
+    "curious":   ["LLMs", "RAG", "LangChain", "Embeddings", "Vector DBs"],
+    "goal":      "Generative AI Engineer",
+}
+```
+
+## 🔎 Retrieved: my projects
+
+<sub>Click a result to expand it.</sub>
+
+<details open>
+<summary><b>📄 Result #1 · AI-Powered Pitch Deck Analyzer</b>: reads a startup deck and questions its claims</summary>
 <br>
 
-<a href="https://github.com/GuruprasadMopagar">
-  <img src="https://img.shields.io/badge/GitHub-GuruprasadMopagar-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<img src="https://img.shields.io/badge/Focus-Artificial%20Intelligence-blueviolet?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Exploring-Generative%20AI-8A2BE2?style=for-the-badge" />
+- Extracts PDF text with PyMuPDF, with a Tesseract OCR fallback
+- Chunks and embeds text, then retrieves with FAISS
+- Extracts 7 business fields
+- Evaluates Team, Market, Traction and Clarity
+- Flags unsupported claims, missing information and inconsistencies
+- Runs scoring and claim checking in parallel
+- Streamlit dashboard with analysis and comparison pages
 
-</div>
+![Python](https://img.shields.io/badge/Python-1e1b4b?style=flat-square) ![Streamlit](https://img.shields.io/badge/Streamlit-1e1b4b?style=flat-square) ![LangChain](https://img.shields.io/badge/LangChain-1e1b4b?style=flat-square) ![FAISS](https://img.shields.io/badge/FAISS-1e1b4b?style=flat-square) ![OpenRouter](https://img.shields.io/badge/OpenRouter-1e1b4b?style=flat-square) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-1e1b4b?style=flat-square) ![PyMuPDF](https://img.shields.io/badge/PyMuPDF-1e1b4b?style=flat-square) ![Tesseract OCR](https://img.shields.io/badge/Tesseract_OCR-1e1b4b?style=flat-square)
 
----
+</details>
 
-## 👨‍💻 About Me
+```mermaid
+flowchart LR
+    A[📄 Pitch deck] --> B[PyMuPDF / OCR] --> C[Chunk + embed] --> D[(FAISS)]
+    D --> E[Extract 7 fields]
+    E --> F[⚖️ Score]
+    E --> G[🕵️ Check claims]
+    F --> H[📊 Dashboard]
+    G --> H
+```
 
-I'm a **Computer Science and Engineering graduate (B.E.)** passionate about Artificial Intelligence, Machine Learning, and Generative AI.
+<details>
+<summary><b>📄 Result #2 · LLM Resume Analyzer</b>: matches a resume against a job description</summary>
+<br>
 
-I enjoy exploring emerging AI technologies and developing practical applications that solve real-world problems.
+- Analyzes resumes and job descriptions with LLMs
+- Matches the two and identifies skill gaps
+- Suggests improvements
+- Interactive Streamlit interface
 
-- 🎓 B.E. in Computer Science and Engineering.
-- 🐍 Working with Python and SQL.
-- 🤖 Exploring Machine Learning, Deep Learning, and NLP.
-- 🧠 Interested in LLMs, RAG, LangChain, embeddings, and vector databases.
-- 🚀 Building practical AI-powered applications.
-- 📍 Based in Bengaluru, India.
+![Python](https://img.shields.io/badge/Python-1e1b4b?style=flat-square) ![Streamlit](https://img.shields.io/badge/Streamlit-1e1b4b?style=flat-square) ![LangChain](https://img.shields.io/badge/LangChain-1e1b4b?style=flat-square) ![OpenRouter](https://img.shields.io/badge/OpenRouter-1e1b4b?style=flat-square) ![LLMs](https://img.shields.io/badge/LLMs-1e1b4b?style=flat-square)
 
----
+</details>
 
-## 🚀 Featured Projects
+<details>
+<summary><b>📄 Result #3 · Emotion Detection Using NLP</b>: identifies emotions in text</summary>
+<br>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+- Text analysis with NLP techniques
+- Machine learning based classification and prediction
 
-### 🧠 AI-Powered Pitch Deck Analyzer
+![Python](https://img.shields.io/badge/Python-1e1b4b?style=flat-square) ![NLP](https://img.shields.io/badge/NLP-1e1b4b?style=flat-square) ![Machine Learning](https://img.shields.io/badge/Machine_Learning-1e1b4b?style=flat-square)
 
-An AI-powered application that analyzes startup pitch decks using Retrieval-Augmented Generation (RAG).
+</details>
 
-**Key Features:**
-- PDF extraction using PyMuPDF.
-- OCR fallback using Tesseract.
-- Text chunking and embedding generation.
-- FAISS-based vector retrieval.
-- Extracts 7 important business fields.
-- Evaluates Team, Market, Traction, and Clarity.
-- Identifies unsupported claims, missing information, and inconsistencies.
-- Parallel processing for scoring and claim checking.
-- Streamlit dashboard with analysis and comparison pages.
+<details>
+<summary><b>📄 Result #4 · Customer Shopping Behaviour Analysis</b>: turns shopping data into business insights</summary>
+<br>
 
-**Tech Stack:**
+- Analyzes customer behaviour and shopping patterns
+- Uses Pandas, NumPy and SQL
+- Interactive Power BI dashboards
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
-![FAISS](https://img.shields.io/badge/FAISS-00599C?style=flat-square)
-![OpenRouter](https://img.shields.io/badge/OpenRouter-6467F2?style=flat-square)
-![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![PyMuPDF](https://img.shields.io/badge/PyMuPDF-3776AB?style=flat-square)
-![Tesseract](https://img.shields.io/badge/Tesseract_OCR-4285F4?style=flat-square)
+![Python](https://img.shields.io/badge/Python-1e1b4b?style=flat-square) ![Pandas](https://img.shields.io/badge/Pandas-1e1b4b?style=flat-square) ![NumPy](https://img.shields.io/badge/NumPy-1e1b4b?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-1e1b4b?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-1e1b4b?style=flat-square) ![Power BI](https://img.shields.io/badge/Power_BI-1e1b4b?style=flat-square)
 
-</td>
+</details>
 
-<td width="50%" valign="top">
+**🧪 On the workbench:** SQL Revision Lab, an interactive SQL practice platform for data interview preparation.
 
-### 📄 LLM Resume Analyzer
+## 🧠 My stack, by layer
 
-An LLM-powered application that analyzes resumes, compares them against job descriptions, evaluates matching, and generates actionable improvement suggestions.
+| Layer | Tools |
+|---|---|
+| 🖥️ **Interface** | Streamlit · Power BI |
+| 🤖 **LLM & agents** | LangChain · LangGraph · OpenRouter · RAG |
+| 🧲 **Retrieval** | FAISS · Hugging Face Embeddings · PyMuPDF · Tesseract OCR |
+| 📐 **ML & NLP** | Scikit-learn · Machine Learning · Deep Learning · NLP |
+| 📊 **Data** | SQL · Pandas · NumPy · Matplotlib · Seaborn |
+| 🔧 **Foundation** | Python · Git · GitHub · uv · VS Code |
 
-**Key Features:**
-- Resume analysis using LLMs.
-- Job description analysis.
-- Resume and job matching.
-- Identification of skill gaps.
-- AI-generated improvement suggestions.
-- Interactive Streamlit interface.
-
-**Tech Stack:**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
-![OpenRouter](https://img.shields.io/badge/OpenRouter-6467F2?style=flat-square)
-![LLMs](https://img.shields.io/badge/LLMs-8A2BE2?style=flat-square)
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 😊 Emotion Detection Using NLP
-
-A Natural Language Processing project focused on identifying and understanding emotions expressed in text.
-
-**Key Features:**
-- Text-based emotion detection.
-- Natural Language Processing techniques.
-- Machine Learning-based classification.
-- Text analysis and prediction.
-
-**Tech Stack:**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![NLP](https://img.shields.io/badge/NLP-6A5ACD?style=flat-square)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=flat-square)
-
-</td>
-
-<td width="50%" valign="top">
-
-### 📊 Customer Shopping Behaviour Analysis
-
-An exploratory data analysis project focused on understanding customer shopping patterns and deriving meaningful business insights.
-
-**Key Features:**
-- Customer behaviour analysis.
-- Data manipulation using Pandas and NumPy.
-- SQL-based data querying.
-- Identifying shopping patterns.
-- Business insights and visualization.
-- Interactive Power BI dashboards.
-
-**Tech Stack:**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-
-</td>
-</tr>
-</table>
-
-<p align="center"><a href="https://github.com/GuruprasadMopagar?tab=repositories"><b>Explore all my repositories →</b></a></p>
-
----
-
-## 🛠️ Technologies & Tools
-
-### 💻 Programming & Data Analysis
-
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-</p>
-
-### 🤖 Machine Learning & NLP
-
-<p>
-<img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Deep_Learning-8E44AD?style=for-the-badge" />
-<img src="https://img.shields.io/badge/NLP-6A5ACD?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-</p>
-
-### 🧠 Generative AI & RAG
-
-<p>
-<img src="https://img.shields.io/badge/LLMs-8A2BE2?style=for-the-badge" />
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge" />
-<img src="https://img.shields.io/badge/LangGraph-2E8B57?style=for-the-badge" />
-<img src="https://img.shields.io/badge/RAG-4169E1?style=for-the-badge" />
-<img src="https://img.shields.io/badge/FAISS-00599C?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Hugging_Face_Embeddings-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-<img src="https://img.shields.io/badge/OpenRouter-6467F2?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-</p>
-
-### ⚙️ AI Application & Developer Tools
-
-<p>
-<img src="https://img.shields.io/badge/PyMuPDF-3776AB?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Tesseract_OCR-4285F4?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/uv-DE5FE9?style=for-the-badge" />
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-</p>
-
----
-
-## 📈 GitHub Statistics
+## 📡 Live signals
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=GuruprasadMopagar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GuruprasadMopagar&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br><br>
-
-<img width="65%" src="https://streak-stats.demolab.com?user=GuruprasadMopagar&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=GuruprasadMopagar&show_icons=true&theme=radical&hide_border=true" alt="GitHub statistics">
+<img width="49%" src="https://streak-stats.demolab.com?user=GuruprasadMopagar&theme=radical&hide_border=true" alt="Contribution streak">
 
 </div>
 
----
+## 🛰️ Next epoch
 
-## 🌱 Currently Exploring
-
-- 🤖 Strengthening Machine Learning and Deep Learning foundations.
-- 🧠 Building intelligent LLM applications using RAG.
-- 🔗 Exploring agentic AI workflows with LangGraph.
-- 🐍 Improving Python, SQL, and problem-solving skills.
-- 🚀 Developing practical applications using Generative AI.
-
----
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-<a href="https://github.com/GuruprasadMopagar">
-<img src="https://img.shields.io/badge/GitHub-GuruprasadMopagar-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<br><br>
-
-💬 Open to learning, collaborating, and exploring opportunities in AI/ML and Generative AI.
-
-</div>
+- [ ] Stronger Machine Learning and Deep Learning foundations
+- [ ] Better LLM applications with RAG
+- [ ] Agentic workflows with LangGraph
+- [ ] Sharper Python, SQL and problem-solving
 
 ---
 
 <div align="center">
 
-### ✨ Building. Learning. Experimenting. Improving.
-
-**Thanks for visiting my GitHub profile!**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A5ACD,100:00BFFF&height=100&section=footer" />
+**`> end of context.`** Want the rest? [Explore my repositories](https://github.com/GuruprasadMopagar?tab=repositories).
 
 </div>
