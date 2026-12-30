@@ -42,15 +42,7 @@ guruprasad = {
 
 </details>
 
-```mermaid
-flowchart LR
-    A[📄 Pitch deck] --> B[PyMuPDF / OCR] --> C[Chunk + embed] --> D[(FAISS)]
-    D --> E[Extract 7 fields]
-    E --> F[⚖️ Score]
-    E --> G[🕵️ Check claims]
-    F --> H[📊 Dashboard]
-    G --> H
-```
+<img src="./pitch.svg" width="100%" alt="Pitch deck pipeline: extraction, FAISS retrieval, seven fields, scoring and claim checking">
 
 <details open>
 <summary><b>📄 Result #2 · AI-Powered Resume Analyzer & Job Matcher</b>: scores a resume against a job and shows the skill gaps</summary>
@@ -68,17 +60,7 @@ flowchart LR
 
 </details>
 
-```mermaid
-flowchart LR
-    R[📄 Resume<br>PDF / DOCX] --> T[Text extraction] --> A[🧑 Resume prompt]
-    J[💼 Job description] --> B[📋 Job prompt]
-    A --> M[🎯 Matching prompt]
-    B --> M
-    M --> S[📊 Match score]
-    M --> I[✨ Improvement prompt]
-    S --> UI[🖥️ Streamlit results]
-    I --> UI
-```
+<img src="./resume.svg" width="100%" alt="Resume and job description compared into a match score, skill gaps and tips">
 
 | Match score | 80 and above | 60 to 79 | 40 to 59 | Below 40 |
 |---|---|---|---|---|
