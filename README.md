@@ -52,18 +52,37 @@ flowchart LR
     G --> H
 ```
 
-<details>
-<summary><b>📄 Result #2 · LLM Resume Analyzer</b>: matches a resume against a job description</summary>
+<details open>
+<summary><b>📄 Result #2 · AI-Powered Resume Analyzer & Job Matcher</b>: scores a resume against a job and shows the skill gaps</summary>
 <br>
 
-- Analyzes resumes and job descriptions with LLMs
-- Matches the two and identifies skill gaps
-- Suggests improvements
-- Interactive Streamlit interface
+- Reads PDF resumes with PyMuPDF and DOCX resumes with python-docx
+- Takes the job description as text
+- Uses four dedicated prompts: resume, job, matching, improvement
+- Returns a match percentage with matched, partially matched and missing skills
+- Highlights strengths, weaknesses, resume improvements and ATS tips
+- Parses structured JSON responses, including ones wrapped in code fences
+- Handles missing inputs, unsupported formats, empty extraction and API errors
 
-![Python](https://img.shields.io/badge/Python-1e1b4b?style=flat-square) ![Streamlit](https://img.shields.io/badge/Streamlit-1e1b4b?style=flat-square) ![LangChain](https://img.shields.io/badge/LangChain-1e1b4b?style=flat-square) ![OpenRouter](https://img.shields.io/badge/OpenRouter-1e1b4b?style=flat-square) ![LLMs](https://img.shields.io/badge/LLMs-1e1b4b?style=flat-square)
+![Python](https://img.shields.io/badge/Python-1e1b4b?style=flat-square) ![Streamlit](https://img.shields.io/badge/Streamlit-1e1b4b?style=flat-square) ![LangChain](https://img.shields.io/badge/LangChain-1e1b4b?style=flat-square) ![OpenRouter](https://img.shields.io/badge/OpenRouter-1e1b4b?style=flat-square) ![NVIDIA Nemotron](https://img.shields.io/badge/NVIDIA_Nemotron-1e1b4b?style=flat-square) ![PyMuPDF](https://img.shields.io/badge/PyMuPDF-1e1b4b?style=flat-square) ![python-docx](https://img.shields.io/badge/python--docx-1e1b4b?style=flat-square)
 
 </details>
+
+```mermaid
+flowchart LR
+    R[📄 Resume<br>PDF / DOCX] --> T[Text extraction] --> A[🧑 Resume prompt]
+    J[💼 Job description] --> B[📋 Job prompt]
+    A --> M[🎯 Matching prompt]
+    B --> M
+    M --> S[📊 Match score]
+    M --> I[✨ Improvement prompt]
+    S --> UI[🖥️ Streamlit results]
+    I --> UI
+```
+
+| Match score | 80 and above | 60 to 79 | 40 to 59 | Below 40 |
+|---|---|---|---|---|
+| **Category** | 🟢 Excellent | 🔵 Good | 🟡 Moderate | 🔴 Low |
 
 <details>
 <summary><b>📄 Result #3 · Emotion Detection Using NLP</b>: identifies emotions in text</summary>
@@ -96,7 +115,7 @@ flowchart LR
 |---|---|
 | 🖥️ **Interface** | Streamlit · Power BI |
 | 🤖 **LLM & agents** | LangChain · LangGraph · OpenRouter · RAG |
-| 🧲 **Retrieval** | FAISS · Hugging Face Embeddings · PyMuPDF · Tesseract OCR |
+| 🧲 **Retrieval** | FAISS · Hugging Face Embeddings · PyMuPDF · python-docx · Tesseract OCR |
 | 📐 **ML & NLP** | Scikit-learn · Machine Learning · Deep Learning · NLP |
 | 📊 **Data** | SQL · Pandas · NumPy · Matplotlib · Seaborn |
 | 🔧 **Foundation** | Python · Git · GitHub · uv · VS Code |
