@@ -98,11 +98,7 @@ flowchart LR
 
 </details>
 
-```mermaid
-flowchart LR
-    A[✍️ 28×28 image] --> B[Conv 32 + ReLU] --> C[Max pool] --> D[Conv 64 + ReLU] --> E[Max pool]
-    E --> F[Flatten] --> G[Dense 128] --> H[Dropout 0.5] --> I[Softmax 10] --> J[🔢 Digit]
-```
+<img src="./cnn.svg" width="100%" alt="CNN: 28x28 image, two convolution and pooling stages, Dense 128 with dropout, softmax over ten digits">
 
 | Model | Architecture | Accuracy |
 |---|---|---|
