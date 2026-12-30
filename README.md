@@ -113,13 +113,6 @@ guruprasad = {
 | 📊 **Data** | SQL · Pandas · NumPy · Matplotlib · Seaborn |
 | 🔧 **Foundation** | Python · Git · GitHub · uv · VS Code |
 
-## 📡 Live signals
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=GuruprasadMopagar&show_icons=true&theme=radical&hide_border=true" alt="GitHub statistics">
-<img width="49%" src="https://streak-stats.demolab.com?user=GuruprasadMopagar&theme=radical&hide_border=true" alt="Contribution streak">
-
 </div>
 
 ## 🛰️ Next epoch
